@@ -1,0 +1,47 @@
+transformers
+datasets
+multiprocess
+dill
+numpy
+scipy
+mne
+h5py
+pandas
+tqdm
+einops
+omegaconf
+wandb
+pydantic
+pyyaml
+pytz
+openpyxl
+pyarrow
+scikit-learn
+scikit-multilearn
+s3fs
+matplotlib
+requests
+fsspec
+botocore
+plotly
+seaborn
+pillow
+tensorboardx
+parse
+pyyaml-include
+mne-bids
+comet_ml
+lightning
+timm
+tiktoken
+linear_attention_transformer
+sympy
+torch-optimi
+debugpy
+
+# braindecode
+# torch
+# torchaudio
+# torchvision
+# moabb
+# captum
