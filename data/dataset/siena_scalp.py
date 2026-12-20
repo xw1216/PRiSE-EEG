@@ -248,7 +248,8 @@ class SienaScalpBuilder(EEGDatasetBuilder):
         df['split'] = 'train'
         df.loc[df['subject'].isin([16, 17]), 'split'] = 'test'
 
-        df.loc[df['subject'].between(9, 13), 'split'] = 'valid'
+        # Only PN09 and PN13 belong to the validation set.
+        df.loc[df['subject'].isin([9, 13]), 'split'] = 'valid'
         return df
 
     def standardize_chs_names(self, montage: str):
